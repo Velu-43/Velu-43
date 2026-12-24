@@ -1,130 +1,157 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:172554,100:6366F1&height=230&section=header&text=VELMURUGAN%20M&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20B.TECH%20INFORMATION%20TECHNOLOGY&descSize=14&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080B16,50:172554,100:6366F1\&height=230\&section=header\&text=VELMURUGAN%20M\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=WEB%20DEVELOPER%20%7C%20B.TECH%20INFORMATION%20TECHNOLOGY\&descSize=14\&descAlignY=60\&animation=fadeIn)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,40:312E81,100:06B6D4&height=220&section=header&text=VELMURUGAN%20M&fontSize=52&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=BUILDING%20THE%20WEB%20WITH%20CREATIVITY%20%26%20CODE&descSize=13&descAlignY=60"/>
 
-# 👨‍💻 VelMurugan M
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+VelMurugan+M+%F0%9F%91%8B;Web+Developer+%F0%9F%92%BB;UI%2FUX+Design+Enthusiast+%F0%9F%8E%A8;Turning+Ideas+Into+Digital+Experiences+%E2%9C%A8" alt="Typing SVG"/>
 
-### Web Developer | UI/UX Enthusiast | Technology Explorer
+<br/>
 
-**Transforming ideas into meaningful digital experiences.**
+<a href="https://www.linkedin.com/in/velmurugan-m-280510331">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:mrvelmurugan2007@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
 
-\<p>
-\<a href="[https://www.linkedin.com/in/velmurugan-m-280510331](https://www.linkedin.com/in/velmurugan-m-280510331)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
-\<a href="mailto\:mrvelmurugan2007\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
-\</p>
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS"/>
 
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=6366f1&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=6366f1\&label=PROFILE+VIEWS)"/>
-
-\</div>
-
----
-
-## ◈ ABOUT ME
-
-I'm a B.Tech Information Technology student and aspiring Web Developer passionate about building modern, functional, and user-friendly digital experiences.
-
-- 🎓 **Education:** Hindusthan College of Engineering and Technology (2024–2028)
-- 💼 **Experience:** Web Development Intern at Rinex Technology (Jan–Mar 2026)
-- 📍 **Location:** Tiruchirappalli, India
-- 🤝 **Community:** NSS Volunteer
-- 🎨 **Interest:** UI/UX Design & Frontend Development
-- 🚀 **Goal:** Build impactful applications and grow as a software developer.
+</div>
 
 ---
 
-## ◈ TECHNOLOGY STACK
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-\<div align="center">
+```yaml
+name: VelMurugan M
+role: Web Developer
+education: B.Tech Information Technology
+college: Hindusthan College of Engineering and Technology
+duration: 2024 - 2028
+location: Tiruchirappalli, India
 
-### FRONTEND & BACKEND
+experience:
+  - Web Development Intern @ Rinex Technology
+  - January 2026 - March 2026
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb&theme=dark](https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb\&theme=dark)"/>
+interests:
+  - Web Development
+  - UI/UX Design
+  - Software Engineering
+  - Emerging Technologies
 
-### PROGRAMMING LANGUAGES
+community: NSS Volunteer
 
-\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark](https://skillicons.dev/icons?i=python,java,c,cpp\&theme=dark)"/>
+mindset: "Learn. Build. Improve. Repeat."
+```
 
-### TOOLS & TECHNOLOGIES
+<h2 align="center">✦ TECH ARSENAL ✦</h2>
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)"/>
+<div align="center">
 
-\</div>
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb&theme=dark" />
+
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark" />
+
+**Developer Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</div>
 
 ---
 
-## ◈ FEATURED PROJECTS
+<h2 align="center">✦ PROJECTS ✦</h2>
 
-\<table> \<tr> \<td width="50%">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🎓 Student Attendance Management System
+<h3 align="center">🎓 Attendance Management</h3>
 
-A web-based attendance platform designed for students and administrators.
-
-**Features**
+<p align="center">A web-based student attendance platform.</p>
 
 - Student & Admin Login
 - Attendance Marking
-- Attendance Report Viewing
+- Report Viewing
 
-**Tech:** HTML · CSS · JavaScript
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+</p>
 
-\</td> \<td width="50%">
+</td>
+<td width="50%" valign="top">
 
-### 🔐 Password Strength Checker
+<h3 align="center">🔐 Password Strength Checker</h3>
 
-A Python-based utility that evaluates password strength.
+<p align="center">A Python utility for password strength evaluation.</p>
 
-**Features**
-
-- Password Strength Evaluation
+- Password Evaluation
 - Weak / Medium / Strong Classification
-- Basic Security Awareness
+- Security Awareness
 
-**Tech:** Python
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+</p>
 
-\</td> \</tr> \</table>
-
----
-
-## ◈ CERTIFICATIONS & ACHIEVEMENTS
-
-| Certification                            | Institution         | Score |
-| :--------------------------------------- | :------------------ | :---: |
-| NPTEL Elite – Cloud Computing            | IIT Kharagpur       |  75%  |
-| NPTEL Elite – Cyber Security and Privacy | IIT Madras          |  69%  |
-| Python Foundation Certification          | Infosys Springboard |   —   |
-| Building AI Agents with MongoDB          | MongoDB             |   —   |
+</td>
+</tr>
+</table>
 
 ---
 
-## ◈ GITHUB STATISTICS
+<h2 align="center">✦ CERTIFICATIONS ✦</h2>
 
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=818CF8&icon_color=38BDF8&text_color=E2E8F0](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=818CF8\&icon_color=38BDF8\&text_color=E2E8F0)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=818CF8&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=818CF8\&text_color=E2E8F0)"/>
-
-\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=080B16](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true\&background=080B16)"/>
-
-\</div>
+| Certification | Organization |
+|---|---|
+| NPTEL Elite – Cloud Computing (75%) | IIT Kharagpur |
+| NPTEL Elite – Cyber Security and Privacy (69%) | IIT Madras |
+| Python Foundation Certification | Infosys Springboard |
+| Building AI Agents with MongoDB | MongoDB |
 
 ---
 
-## ◈ CURRENT FOCUS
+<h2 align="center">✦ GITHUB ANALYTICS ✦</h2>
 
-- Improving Frontend Development Skills
-- Exploring Modern UI/UX Principles
-- Strengthening Data Structures & Algorithms
-- Building Practical Web Applications
-- Exploring AI and Emerging Technologies
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&icon_color=A78BFA&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=FFFFFF"/>
+
+<br/>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8"/>
+
+</div>
 
 ---
 
-\<div align="center">
+<h2 align="center">✦ CONTRIBUTION GRAPH ✦</h2>
 
-### ✦ BUILD WITH PURPOSE. DESIGN WITH PASSION. INNOVATE WITH CODE. ✦
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:172554,100:080B16&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6366F1,50:172554,100:080B16\&height=120\&section=footer)"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
-\</div>
+</div>
+
+---
+
+<h2 align="center">✦ CURRENTLY FOCUSING ON ✦</h2>
+
+<div align="center">
+
+`Frontend Development` • `UI/UX Design` • `DSA` • `MongoDB` • `AI Technologies`
+
+<br/>
+
+### 💫 "Dream in Design. Think in Logic. Build with Code."
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:050816&height=130&section=footer"/>
+
+</div>
