@@ -1,91 +1,130 @@
-# 🟢 VelMurugan M
+&#x20;\<div align="center">
 
-<div align="center">
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:080B16,50:172554,100:6366F1&height=230&section=header&text=VELMURUGAN%20M&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20B.TECH%20INFORMATION%20TECHNOLOGY&descSize=14&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:080B16,50:172554,100:6366F1\&height=230\&section=header\&text=VELMURUGAN%20M\&fontSize=52\&fontColor=FFFFFF\&fontAlignY=38\&desc=WEB%20DEVELOPER%20%7C%20B.TECH%20INFORMATION%20TECHNOLOGY\&descSize=14\&descAlignY=60\&animation=fadeIn)"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6c2eb9,100:00ff99&height=200&section=header&text=VELMURUGAN%20M&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20%7C%20B.Tech%20IT%20Student&descAlignY=60&descSize=18" width="100%"/>
+# 👨‍💻 VelMurugan M
 
-### ⚡ Building Ideas Into Digital Experiences
+### Web Developer | UI/UX Enthusiast | Technology Explorer
 
-**Web Developer | UI/UX Enthusiast | Tech Explorer**
+**Transforming ideas into meaningful digital experiences.**
 
-🌐 I build web applications and continuously explore modern technologies and creative UI/UX designs.
+\<p>
+\<a href="[https://www.linkedin.com/in/velmurugan-m-280510331](https://www.linkedin.com/in/velmurugan-m-280510331)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>\</a>
+\<a href="mailto\:mrvelmurugan2007\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>\</a>
+\</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00ff99?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/velmurugan-m-280510331)
-[![Email](https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrvelmurugan2007@gmail.com)
+\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=6366f1&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=6366f1\&label=PROFILE+VIEWS)"/>
 
-</div>
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Information Technology — Hindusthan College of Engineering and Technology (2024–2028)
-- 💼 Web Development Intern — Rinex Technology (Jan–Mar 2026)
-- 📍 Tiruchirappalli, India
-- 🤝 NSS Volunteer
-- 🎨 Exploring UI/UX design and modern web experiences
-- 🚀 Passionate about building useful digital solutions
-
-## 🛠️ Tech Stack
-
-**Frontend & Backend**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-**Other Skills**
-
-`Data Structures & Algorithms` · `Problem Solving` · `UI/UX Design`
+\</div>
 
 ---
 
-## 🚀 Featured Projects
+## ◈ ABOUT ME
 
-### 01. Student Attendance Management System
+I'm a B.Tech Information Technology student and aspiring Web Developer passionate about building modern, functional, and user-friendly digital experiences.
 
-- Student and admin login functionality
-- Attendance marking system
-- Attendance report viewing
-
-**Built with:** HTML · CSS · JavaScript
-
-### 02. Password Strength Checker
-
-- Evaluates password strength
-- Identifies Weak, Medium and Strong passwords
-- Helps users understand password security
-
-**Built with:** Python
+- 🎓 **Education:** Hindusthan College of Engineering and Technology (2024–2028)
+- 💼 **Experience:** Web Development Intern at Rinex Technology (Jan–Mar 2026)
+- 📍 **Location:** Tiruchirappalli, India
+- 🤝 **Community:** NSS Volunteer
+- 🎨 **Interest:** UI/UX Design & Frontend Development
+- 🚀 **Goal:** Build impactful applications and grow as a software developer.
 
 ---
 
-## 🏆 Certifications
+## ◈ TECHNOLOGY STACK
 
-| Certification | Institution |
-|---|---|
-| NPTEL Elite – Cloud Computing (75%) | IIT Kharagpur |
-| NPTEL Elite – Cyber Security and Privacy (69%) | IIT Madras |
-| Python Foundation Certification | Infosys Springboard |
-| Building AI Agents with MongoDB | MongoDB |
+\<div align="center">
+
+### FRONTEND & BACKEND
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb&theme=dark](https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb\&theme=dark)"/>
+
+### PROGRAMMING LANGUAGES
+
+\<img src="[https://skillicons.dev/icons?i=python,java,c,cpp&theme=dark](https://skillicons.dev/icons?i=python,java,c,cpp\&theme=dark)"/>
+
+### TOOLS & TECHNOLOGIES
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)"/>
+
+\</div>
 
 ---
 
-<div align="center">
+## ◈ FEATURED PROJECTS
 
-### 💡 Always Learning. Always Building.
+\<table> \<tr> \<td width="50%">
 
-**"Code. Create. Innovate. Repeat."**
+### 🎓 Student Attendance Management System
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff99,50:6c2eb9,100:0d1117&height=120&section=footer" width="100%"/>
+A web-based attendance platform designed for students and administrators.
 
-</div>
+**Features**
+
+- Student & Admin Login
+- Attendance Marking
+- Attendance Report Viewing
+
+**Tech:** HTML · CSS · JavaScript
+
+\</td> \<td width="50%">
+
+### 🔐 Password Strength Checker
+
+A Python-based utility that evaluates password strength.
+
+**Features**
+
+- Password Strength Evaluation
+- Weak / Medium / Strong Classification
+- Basic Security Awareness
+
+**Tech:** Python
+
+\</td> \</tr> \</table>
+
+---
+
+## ◈ CERTIFICATIONS & ACHIEVEMENTS
+
+| Certification                            | Institution         | Score |
+| :--------------------------------------- | :------------------ | :---: |
+| NPTEL Elite – Cloud Computing            | IIT Kharagpur       |  75%  |
+| NPTEL Elite – Cyber Security and Privacy | IIT Madras          |  69%  |
+| Python Foundation Certification          | Infosys Springboard |   —   |
+| Building AI Agents with MongoDB          | MongoDB             |   —   |
+
+---
+
+## ◈ GITHUB STATISTICS
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=818CF8&icon_color=38BDF8&text_color=E2E8F0](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=818CF8\&icon_color=38BDF8\&text_color=E2E8F0)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B16&title_color=818CF8&text_color=E2E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=080B16\&title_color=818CF8\&text_color=E2E8F0)"/>
+
+\<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=080B16](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true\&background=080B16)"/>
+
+\</div>
+
+---
+
+## ◈ CURRENT FOCUS
+
+- Improving Frontend Development Skills
+- Exploring Modern UI/UX Principles
+- Strengthening Data Structures & Algorithms
+- Building Practical Web Applications
+- Exploring AI and Emerging Technologies
+
+---
+
+\<div align="center">
+
+### ✦ BUILD WITH PURPOSE. DESIGN WITH PASSION. INNOVATE WITH CODE. ✦
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:172554,100:080B16&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:6366F1,50:172554,100:080B16\&height=120\&section=footer)"/>
+
+\</div>
